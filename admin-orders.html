@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Market - Order Management</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css"><link rel="stylesheet" href="css/storefront.css"><link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dot-bg-pattern" data-page="admin-orders">
+  <div class="admin-app-layout">
+    <aside class="admin-sidebar">
+      <div>
+        <div class="sidebar-header"><div class="sidebar-logo-icon"><i class="ri-shopping-basket-fill"></i></div><div class="sidebar-logo-text"><h2>Artisan Market</h2><span>MANAGEMENT SYSTEM</span></div></div>
+        <ul class="sidebar-menu">
+          <li><a href="admin-dashboard.html" class="sidebar-link"><i class="ri-grid-fill"></i> Dashboard</a></li>
+          <li><a href="admin-categories.html" class="sidebar-link"><i class="ri-shapes-line"></i> Categories</a></li>
+          <li><a href="admin-products.html" class="sidebar-link"><i class="ri-store-2-line"></i> Products</a></li>
+          <li><a href="admin-brands.html" class="sidebar-link"><i class="ri-bookmark-3-line"></i> Brands</a></li>
+          <li><a href="admin-orders.html" class="sidebar-link active"><i class="ri-file-list-3-line"></i> Orders</a></li>
+          <li><a href="admin-customers.html" class="sidebar-link"><i class="ri-user-shared-line"></i> Customers</a></li>
+          <li><a href="admin-inventory.html" class="sidebar-link"><i class="ri-home-gear-line"></i> Inventory</a></li>
+          <li><a href="admin-suppliers.html" class="sidebar-link"><i class="ri-truck-line"></i> Suppliers</a></li>
+          <li><a href="admin-purchases.html" class="sidebar-link"><i class="ri-shopping-cart-2-line"></i> Purchases</a></li>
+          <li><a href="admin-reports.html" class="sidebar-link"><i class="ri-funds-box-line"></i> Sales Reports</a></li>
+          <li><a href="admin-analytics.html" class="sidebar-link"><i class="ri-bar-chart-2-line"></i> Analytics</a></li>
+          <li><a href="admin-employees.html" class="sidebar-link"><i class="ri-team-line"></i> Employees</a></li>
+          <li><a href="admin-coupons.html" class="sidebar-link"><i class="ri-ticket-2-line"></i> Coupons</a></li>
+          <li><a href="admin-offers.html" class="sidebar-link"><i class="ri-fire-line"></i> Offers</a></li>
+          <li><a href="admin-reviews.html" class="sidebar-link"><i class="ri-star-line"></i> Reviews</a></li>
+          <li><a href="admin-notifications.html" class="sidebar-link"><i class="ri-notification-3-line"></i> Notifications</a></li>
+          <li><a href="admin-settings.html" class="sidebar-link"><i class="ri-settings-4-line"></i> Settings</a></li>
+        </ul>
+      </div>
+      <div><button class="sidebar-quick-bill-btn" onclick="App.openQuickBillPOS()"><i class="ri-shopping-cart-fill"></i> Quick Bill</button><a href="index.html" class="sidebar-logout-btn"><i class="ri-logout-box-r-line"></i> Storefront View</a></div>
+    </aside>
+    <main class="admin-main-content">
+      <header class="admin-top-bar">
+        <div class="input-wrapper search-pill-input"><i class="ri-search-line input-icon"></i><input type="text" class="artisan-input global-search-input" placeholder="Search orders..."></div>
+        <div class="top-bar-right">
+          <button class="theme-toggle-btn" onclick="Theme.toggleTheme()"></button>
+          <a href="index.html" class="btn btn-secondary btn-sm"><i class="ri-store-line"></i> Storefront</a>
+          <a href="admin-notifications.html" class="icon-btn-badge"><i class="ri-notification-3-line"></i><div class="notification-dot"></div></a>
+          <a href="admin-settings.html" class="icon-btn-badge"><i class="ri-settings-3-line"></i></a>
+          <a href="admin-profile.html" class="user-profile-pill"><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=100&q=80" class="user-avatar"><div class="user-info-text"><h4>Alex Mercer</h4><p>MARKET ADMIN</p></div></a>
+        </div>
+      </header>
+      <div id="admin-view-container" class="admin-view-wrapper"></div>
+      <footer class="admin-footer"><div>© 2026 Artisan Market Management.</div><div>PRIVACY | TERMS | HELP</div></footer>
+    </main>
+  </div>
+  <script src="js/theme.js"></script><script src="js/store.js"></script><script src="js/charts.js"></script><script src="js/components.js"></script><script src="js/app.js"></script>
+</body>
+</html>

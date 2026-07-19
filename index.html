@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Artisan Market - Organic Grocery Store</title>
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/storefront.css">
+  <link rel="stylesheet" href="css/dashboard.css">
+</head>
+<body class="dot-bg-pattern" data-page="landing">
+
+  <header class="storefront-header">
+    <div class="header-container">
+      <a href="index.html" class="brand-logo">
+        <div class="brand-icon"><i class="ri-shopping-basket-fill"></i></div>
+        <div>
+          <div class="brand-title">Artisan Market</div>
+          <div class="brand-subtitle">MANAGEMENT SYSTEM</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="shop.html" class="nav-link">Shop Marketplace</a></li>
+        <li><a href="customer-dashboard.html" class="nav-link">My Account</a></li>
+        <li><a href="login.html" class="nav-link">Login / Auth</a></li>
+      </ul>
+
+      <div class="header-actions">
+        <div class="input-wrapper search-pill-input" style="width: 220px;">
+          <i class="ri-search-line input-icon"></i>
+          <input type="text" class="artisan-input global-search-input" placeholder="Search fresh goods...">
+        </div>
+
+        <!-- Theme Switcher Toggle Button -->
+        <button class="theme-toggle-btn" onclick="Theme.toggleTheme()"></button>
+
+        <a href="cart.html" class="btn btn-secondary btn-icon cart-btn-badge">
+          <i class="ri-shopping-bag-line" style="font-size: 1.25rem;"></i>
+          <span id="cart-badge-count" class="cart-count">2</span>
+        </a>
+
+        <a href="admin-dashboard.html" class="mode-switcher-pill">
+          <i class="ri-dashboard-3-line"></i> Admin Portal
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-view-container"></main>
+
+  <footer style="background: var(--color-primary-dark); color: #FFFFFF; padding: 4rem 2rem 2rem 2rem; margin-top: 4rem;">
+    <div style="max-width: 1300px; margin: 0 auto; display: grid; grid-template-columns: 1.5fr repeat(3, 1fr); gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255, 255, 255, 0.1);">
+      <div>
+        <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 1rem;">
+          <div class="brand-icon"><i class="ri-shopping-basket-fill"></i></div>
+          <h3 style="color: #FFFFFF;" class="heading-md">Artisan Market</h3>
+        </div>
+        <p style="color: #A3C9B6; font-size: 0.9rem;">SaaS-powered neighborhood artisanal grocery store. Sourced daily from organic local farms.</p>
+      </div>
+      <div>
+        <h4 style="color: #FFFFFF; margin-bottom: 1rem;">Navigation</h4>
+        <p><a href="index.html" style="color: #A3C9B6; text-decoration: none;">Home</a></p>
+        <p><a href="shop.html" style="color: #A3C9B6; text-decoration: none;">Fresh Produce</a></p>
+        <p><a href="cart.html" style="color: #A3C9B6; text-decoration: none;">Shopping Cart</a></p>
+      </div>
+      <div>
+        <h4 style="color: #FFFFFF; margin-bottom: 1rem;">Customer Care</h4>
+        <p style="color: #A3C9B6;">Delivery Tracking</p>
+        <p style="color: #A3C9B6;">Organic Certification</p>
+        <p style="color: #A3C9B6;">Support & FAQs</p>
+      </div>
+      <div>
+        <h4 style="color: #FFFFFF; margin-bottom: 1rem;">Store Contact</h4>
+        <p style="color: #A3C9B6;"><i class="ri-map-pin-line"></i> 742 Evergreen Terrace</p>
+        <p style="color: #A3C9B6;"><i class="ri-phone-line"></i> +1 (800) 555-ARTISAN</p>
+      </div>
+    </div>
+    <div style="text-align: center; color: #A3C9B6; font-size: 0.82rem; padding-top: 2rem;">
+      © 2026 Artisan Market Management. Proudly serving the neighborhood.
+    </div>
+  </footer>
+
+  <script src="js/theme.js"></script>
+  <script src="js/store.js"></script>
+  <script src="js/charts.js"></script>
+  <script src="js/components.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

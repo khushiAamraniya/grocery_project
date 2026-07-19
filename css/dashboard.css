@@ -1,0 +1,547 @@
+/* ==========================================================================
+   SAAS ADMIN & MANAGER DASHBOARD STYLES
+   Exact design implementation matching uploaded Market Overview, Market Sections,
+   and All Products screens.
+   ========================================================================== */
+
+/* Main SaaS App Container */
+.admin-app-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: var(--color-bg-main);
+}
+
+/* Dark Forest Sidebar matching screenshots */
+.admin-sidebar {
+  width: 270px;
+  background-color: var(--color-primary-dark);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 2rem 1.25rem;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 950;
+  border-top-right-radius: var(--radius-xl);
+  border-bottom-right-radius: var(--radius-xl);
+  box-shadow: 6px 0 24px rgba(5, 46, 28, 0.15);
+  transition: transform var(--transition-normal);
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding-bottom: 2rem;
+  margin-bottom: 1.5rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.sidebar-logo-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-accent-terracotta);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  box-shadow: 0 4px 14px rgba(200, 75, 36, 0.4);
+}
+
+.sidebar-logo-text h2 {
+  color: #FFFFFF;
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.sidebar-logo-text span {
+  color: #A3C9B6;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* Sidebar Navigation Items */
+.sidebar-menu {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  overflow-y: auto;
+  padding-right: 0.2rem;
+}
+
+.sidebar-link {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  padding: 0.8rem 1.1rem;
+  border-radius: var(--radius-pill);
+  color: #C3D6CB;
+  text-decoration: none;
+  font-size: 0.92rem;
+  font-weight: 600;
+  transition: all var(--transition-fast);
+  cursor: pointer;
+}
+
+.sidebar-link:hover {
+  background: rgba(255, 255, 255, 0.07);
+  color: #FFFFFF;
+}
+
+.sidebar-link.active {
+  background: #11422E;
+  color: #FFFFFF;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.1);
+}
+
+.sidebar-link i {
+  font-size: 1.15rem;
+  color: #8EBAA4;
+}
+
+.sidebar-link.active i {
+  color: #FFFFFF;
+}
+
+/* Sidebar Quick Bill Orange Button */
+.sidebar-quick-bill-btn {
+  background: var(--color-accent-terracotta);
+  color: #FFFFFF;
+  border: none;
+  border-radius: var(--radius-pill);
+  padding: 0.9rem 1.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  font-size: 1rem;
+  font-weight: 800;
+  cursor: pointer;
+  box-shadow: var(--shadow-terracotta);
+  transition: all var(--transition-bounce);
+  margin-top: 1rem;
+  margin-bottom: 0.75rem;
+}
+
+.sidebar-quick-bill-btn:hover {
+  background: #B23F1B;
+  transform: scale(1.02);
+}
+
+.sidebar-logout-btn {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #A3C9B6;
+  text-decoration: none;
+  font-size: 0.9rem;
+  font-weight: 600;
+  padding: 0.6rem 1.1rem;
+  cursor: pointer;
+}
+
+.sidebar-logout-btn:hover {
+  color: #FFFFFF;
+}
+
+/* Main Dashboard Body Container */
+.admin-main-content {
+  margin-left: 270px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* Top Dashboard Header Bar */
+.admin-top-bar {
+  padding: 1.5rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  background: var(--color-bg-main);
+  position: sticky;
+  top: 0;
+  z-index: 800;
+}
+
+.breadcrumbs {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.breadcrumbs span.current {
+  color: var(--color-text-main);
+  font-weight: 700;
+}
+
+.top-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+}
+
+.search-pill-input {
+  width: 320px;
+}
+
+.icon-btn-badge {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  color: var(--color-text-main);
+  transition: all var(--transition-fast);
+}
+
+.icon-btn-badge:hover {
+  background: var(--color-bg-subtle);
+}
+
+.notification-dot {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  width: 8px;
+  height: 8px;
+  background: var(--color-accent-terracotta);
+  border-radius: 50%;
+}
+
+.user-profile-pill {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  background: var(--color-card-bg);
+  border: 1px solid var(--color-card-border);
+  padding: 0.35rem 0.85rem 0.35rem 0.4rem;
+  border-radius: var(--radius-pill);
+  cursor: pointer;
+}
+
+.user-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.user-info-text h4 {
+  font-size: 0.82rem;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.user-info-text p {
+  font-size: 0.65rem;
+  font-weight: 700;
+  color: var(--color-text-light);
+  text-transform: uppercase;
+}
+
+/* Dashboard View Wrapper */
+.admin-view-wrapper {
+  padding: 1rem 2.5rem 3rem 2.5rem;
+  flex: 1;
+}
+
+.view-header-row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+}
+
+.view-header-title h1 {
+  font-size: 1.85rem;
+  font-weight: 800;
+  color: var(--color-text-main);
+  margin-bottom: 0.25rem;
+}
+
+.view-header-title p {
+  font-size: 0.92rem;
+  color: var(--color-text-muted);
+}
+
+/* KPI Summary Cards Grid (Market Overview) */
+.kpi-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.kpi-card {
+  background: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-card-border);
+  padding: 1.5rem;
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.kpi-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+
+.kpi-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--color-terracotta-light);
+  color: var(--color-accent-terracotta);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.25rem;
+}
+
+.kpi-icon-box.green {
+  background: var(--color-primary-light);
+  color: var(--color-primary-dark);
+}
+
+.kpi-icon-box.amber {
+  background: var(--color-amber-light);
+  color: var(--color-accent-amber);
+}
+
+.kpi-title-lbl {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--color-text-muted);
+  margin-bottom: 0.25rem;
+}
+
+.kpi-value-num {
+  font-size: 2rem;
+  font-weight: 800;
+  color: var(--color-text-main);
+  line-height: 1.1;
+}
+
+/* Analytics Grid Layout (Sales Performance & Inventory Mix) */
+.analytics-grid-two-col {
+  display: grid;
+  grid-template-columns: 1.8fr 1fr;
+  gap: 1.75rem;
+  margin-bottom: 2rem;
+}
+
+.chart-card {
+  background: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-card-border);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.chart-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.chart-canvas-container {
+  width: 100%;
+  height: 240px;
+  position: relative;
+}
+
+/* Live Transaction Feed */
+.feed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.feed-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem;
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-md);
+}
+
+.feed-item-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.feed-item-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+/* Category Cards Grid (Market Sections) */
+.market-category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2.5rem;
+}
+
+.market-cat-card {
+  background: var(--color-card-bg);
+  border-radius: var(--radius-lg);
+  border: 1px solid var(--color-card-border);
+  padding: 1.6rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.market-cat-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  background: var(--color-terracotta-light);
+  color: var(--color-accent-terracotta);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  margin-bottom: 1rem;
+}
+
+.market-cat-icon.green { background: var(--color-primary-light); color: var(--color-primary-dark); }
+.market-cat-icon.amber { background: var(--color-amber-light); color: var(--color-accent-amber); }
+
+.stock-progress-bar {
+  width: 100%;
+  height: 6px;
+  background: #EAE6DB;
+  border-radius: 99px;
+  margin: 1.2rem 0 0.5rem 0;
+  overflow: hidden;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: 99px;
+}
+
+.create-partition-card {
+  border: 2px dashed #D3CDBC;
+  background: transparent;
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  min-height: 200px;
+  transition: all var(--transition-fast);
+}
+
+.create-partition-card:hover {
+  background: rgba(255, 255, 255, 0.6);
+  border-color: var(--color-primary-dark);
+}
+
+/* Critical Stock Monitor Grid */
+.stock-monitor-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+  margin-top: 1.5rem;
+  position: relative;
+}
+
+.monitor-card {
+  border: 2px dashed #E2DAC8;
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  background: rgba(255, 255, 255, 0.5);
+}
+
+.floating-add-fab {
+  position: absolute;
+  right: -10px;
+  bottom: 10px;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: var(--color-accent-terracotta);
+  color: #FFFFFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  box-shadow: var(--shadow-terracotta);
+  cursor: pointer;
+  transition: transform var(--transition-bounce);
+}
+
+.floating-add-fab:hover {
+  transform: scale(1.1);
+}
+
+/* POS Quick Bill Drawer / Modal */
+.pos-container {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 1.5rem;
+  height: 80vh;
+}
+
+.pos-products-selector {
+  overflow-y: auto;
+  padding-right: 0.5rem;
+}
+
+.pos-billing-receipt {
+  background: var(--color-bg-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 1px solid var(--color-card-border);
+}
+
+/* Footer Credits */
+.admin-footer {
+  padding: 1.5rem 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1px solid var(--color-card-border);
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
